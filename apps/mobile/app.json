@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "K&A",
+    "slug": "ka-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
+

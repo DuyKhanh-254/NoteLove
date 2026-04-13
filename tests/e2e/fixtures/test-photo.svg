@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-label="E2E test photo">
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f3d5c8" />
+      <stop offset="100%" stop-color="#7f9e9a" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg)" rx="28" />
+  <circle cx="146" cy="154" r="54" fill="#fff4ea" opacity="0.7" />
+  <circle cx="334" cy="186" r="82" fill="#fed977" opacity="0.68" />
+  <path d="M92 358C160 280 238 256 384 328V420H92Z" fill="#fff8f5" opacity="0.74" />
+  <text x="240" y="252" fill="#745849" font-family="Georgia, serif" font-size="58" text-anchor="middle">K&amp;A</text>
+</svg>
